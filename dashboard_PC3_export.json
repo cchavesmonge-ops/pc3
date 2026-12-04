@@ -1,0 +1,1398 @@
+{
+  "metabase_version": "v0.50.26",
+  "dashboard": {
+    "description": "ISW-623 · PC3 — Cubo OLAP sobre matrículas universitarias (mv_cubo)",
+    "archived": false,
+    "view_count": 1,
+    "collection_position": null,
+    "dashcards": [
+      {
+        "size_x": 12,
+        "dashboard_tab_id": null,
+        "series": [],
+        "action_id": null,
+        "collection_authority_level": null,
+        "card": {
+          "cache_invalidated_at": null,
+          "description": null,
+          "archived": false,
+          "view_count": 2,
+          "collection_position": null,
+          "table_id": null,
+          "result_metadata": [
+            {
+              "display_name": "mes",
+              "field_ref": [
+                "field",
+                "mes",
+                {
+                  "base-type": "type/Date"
+                }
+              ],
+              "base_type": "type/Date",
+              "effective_type": "type/Date",
+              "name": "mes",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 24,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/DateTime": {
+                    "earliest": "2024-03-01T00:00:00Z",
+                    "latest": "2026-02-01T00:00:00Z"
+                  }
+                }
+              }
+            },
+            {
+              "display_name": "monto",
+              "field_ref": [
+                "field",
+                "monto",
+                {
+                  "base-type": "type/Decimal"
+                }
+              ],
+              "base_type": "type/Decimal",
+              "effective_type": "type/Decimal",
+              "name": "monto",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 24,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Number": {
+                    "min": 108520.12,
+                    "q1": 126984.765,
+                    "q3": 172794.245,
+                    "max": 190896.88,
+                    "sd": 24568.92823593796,
+                    "avg": 150715.50541666665
+                  }
+                }
+              }
+            }
+          ],
+          "initially_published_at": null,
+          "can_write": true,
+          "database_id": 2,
+          "enable_embedding": false,
+          "collection_id": null,
+          "query_type": "native",
+          "name": "Sede Norte: el monto mensual crece de forma sostenida",
+          "last_used_at": "2026-12-02T03:49:37.643789Z",
+          "type": "question",
+          "query_average_duration": 102,
+          "creator_id": 1,
+          "moderation_reviews": [],
+          "updated_at": "2026-12-02T03:49:13.485914Z",
+          "made_public_by_id": null,
+          "embedding_params": null,
+          "cache_ttl": null,
+          "dataset_query": {
+            "type": "native",
+            "database": 2,
+            "native": {
+              "query": "-- R1: monto por mes de la sede Norte\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, sum(monto) AS monto\nFROM mv_cubo\nWHERE sede = 'Norte'\nGROUP BY 1 ORDER BY 1\n"
+            }
+          },
+          "id": 27,
+          "parameter_mappings": [],
+          "display": "line",
+          "entity_id": "wU3HPDBRqWyOre9wqJWUP",
+          "collection_preview": true,
+          "visualization_settings": {
+            "graph.dimensions": [
+              "mes"
+            ],
+            "graph.x_axis.title_text": "Mes",
+            "graph.y_axis.title_text": "Monto de matrícula (USD)",
+            "graph.show_values": false,
+            "graph.metrics": [
+              "monto"
+            ]
+          },
+          "metabase_version": "v0.50.26 (5a65f46)",
+          "parameters": [],
+          "created_at": "2026-12-02T03:46:02.496562Z",
+          "public_uuid": null
+        },
+        "updated_at": "2026-12-02T03:46:21.534252Z",
+        "col": 0,
+        "id": 32,
+        "parameter_mappings": [],
+        "card_id": 27,
+        "entity_id": "FaKttvEFK2zONnPAfxKN2",
+        "visualization_settings": {},
+        "size_y": 7,
+        "dashboard_id": 2,
+        "created_at": "2026-12-02T03:46:21.534252Z",
+        "row": 0
+      },
+      {
+        "size_x": 12,
+        "dashboard_tab_id": null,
+        "series": [],
+        "action_id": null,
+        "collection_authority_level": null,
+        "card": {
+          "cache_invalidated_at": null,
+          "description": null,
+          "archived": false,
+          "view_count": 3,
+          "collection_position": null,
+          "table_id": null,
+          "result_metadata": [
+            {
+              "display_name": "carrera",
+              "field_ref": [
+                "field",
+                "carrera",
+                {
+                  "base-type": "type/Text"
+                }
+              ],
+              "base_type": "type/Text",
+              "effective_type": "type/Text",
+              "name": "carrera",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 3,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Text": {
+                    "percent-json": 0.0,
+                    "percent-url": 0.0,
+                    "percent-email": 0.0,
+                    "percent-state": 0.0,
+                    "average-length": 8.333333333333334
+                  }
+                }
+              }
+            },
+            {
+              "display_name": "monto",
+              "field_ref": [
+                "field",
+                "monto",
+                {
+                  "base-type": "type/Decimal"
+                }
+              ],
+              "base_type": "type/Decimal",
+              "effective_type": "type/Decimal",
+              "name": "monto",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 3,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Number": {
+                    "min": 1690093.5,
+                    "q1": 1756780.355,
+                    "q3": 2310206.93,
+                    "max": 2427995.6,
+                    "sd": 373639.8506019241,
+                    "avg": 2024976.673333333
+                  }
+                }
+              }
+            }
+          ],
+          "initially_published_at": null,
+          "can_write": true,
+          "database_id": 2,
+          "enable_embedding": false,
+          "collection_id": null,
+          "query_type": "native",
+          "name": "Diseño, Psicología y Eléctrica lideran el monto",
+          "last_used_at": "2026-12-02T03:49:37.643789Z",
+          "type": "question",
+          "query_average_duration": 56,
+          "creator_id": 1,
+          "moderation_reviews": [],
+          "updated_at": "2026-12-02T03:49:13.641668Z",
+          "made_public_by_id": null,
+          "embedding_params": null,
+          "cache_ttl": null,
+          "dataset_query": {
+            "type": "native",
+            "database": 2,
+            "native": {
+              "query": "-- R2: top 3 carreras por monto\n-- vista materializada: el cubo ya viene calculado\nSELECT carrera, sum(monto) AS monto\nFROM mv_cubo\nGROUP BY carrera\nORDER BY monto DESC, carrera\nLIMIT 3\n"
+            }
+          },
+          "id": 28,
+          "parameter_mappings": [],
+          "display": "row",
+          "entity_id": "trAKcU_rrVrqMSIXAHH9b",
+          "collection_preview": true,
+          "visualization_settings": {
+            "graph.dimensions": [
+              "carrera"
+            ],
+            "graph.x_axis.title_text": "Carrera",
+            "graph.y_axis.title_text": "Monto total (USD)",
+            "graph.show_values": true,
+            "graph.metrics": [
+              "monto"
+            ]
+          },
+          "metabase_version": "v0.50.26 (5a65f46)",
+          "parameters": [],
+          "created_at": "2026-12-02T03:46:02.898624Z",
+          "public_uuid": null
+        },
+        "updated_at": "2026-12-02T03:46:21.534252Z",
+        "col": 12,
+        "id": 33,
+        "parameter_mappings": [],
+        "card_id": 28,
+        "entity_id": "H78zOsfEO2j4Z2aTM4tp7",
+        "visualization_settings": {},
+        "size_y": 7,
+        "dashboard_id": 2,
+        "created_at": "2026-12-02T03:46:21.534252Z",
+        "row": 0
+      },
+      {
+        "size_x": 12,
+        "dashboard_tab_id": null,
+        "series": [],
+        "action_id": null,
+        "collection_authority_level": null,
+        "card": {
+          "cache_invalidated_at": null,
+          "description": null,
+          "archived": false,
+          "view_count": 2,
+          "collection_position": null,
+          "table_id": null,
+          "result_metadata": [
+            {
+              "display_name": "modalidad",
+              "field_ref": [
+                "field",
+                "modalidad",
+                {
+                  "base-type": "type/Text"
+                }
+              ],
+              "base_type": "type/Text",
+              "effective_type": "type/Text",
+              "name": "modalidad",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 4,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Text": {
+                    "percent-json": 0.0,
+                    "percent-url": 0.0,
+                    "percent-email": 0.0,
+                    "percent-state": 0.0,
+                    "average-length": 6.5
+                  }
+                }
+              }
+            },
+            {
+              "display_name": "porcentaje",
+              "field_ref": [
+                "field",
+                "porcentaje",
+                {
+                  "base-type": "type/Decimal"
+                }
+              ],
+              "base_type": "type/Decimal",
+              "effective_type": "type/Decimal",
+              "name": "porcentaje",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 4,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Number": {
+                    "min": 9.64,
+                    "q1": 11.72,
+                    "q3": 38.285,
+                    "max": 53.79,
+                    "sd": 19.95964324163469,
+                    "avg": 25.002499999999998
+                  }
+                }
+              }
+            }
+          ],
+          "initially_published_at": null,
+          "can_write": true,
+          "database_id": 2,
+          "enable_embedding": false,
+          "collection_id": null,
+          "query_type": "native",
+          "name": "En Norte, más de la mitad del monto viene de la modalidad dual",
+          "last_used_at": "2026-12-02T03:49:37.643789Z",
+          "type": "question",
+          "query_average_duration": 47,
+          "creator_id": 1,
+          "moderation_reviews": [],
+          "updated_at": "2026-12-02T03:49:13.770343Z",
+          "made_public_by_id": null,
+          "embedding_params": null,
+          "cache_ttl": null,
+          "dataset_query": {
+            "type": "native",
+            "database": 2,
+            "native": {
+              "query": "-- R3: % del monto de la sede Norte por modalidad\n-- vista materializada: el cubo ya viene calculado\nSELECT modalidad, round(100.0 * sum(monto) / sum(sum(monto)) OVER (), 2) AS porcentaje\nFROM mv_cubo\nWHERE sede = 'Norte'\nGROUP BY modalidad ORDER BY modalidad\n"
+            }
+          },
+          "id": 29,
+          "parameter_mappings": [],
+          "display": "bar",
+          "entity_id": "WxNvtsgkFwiy0m0GaM5IZ",
+          "collection_preview": true,
+          "visualization_settings": {
+            "graph.dimensions": [
+              "modalidad"
+            ],
+            "graph.x_axis.title_text": "Modalidad",
+            "graph.y_axis.title_text": "Porcentaje del monto (%)",
+            "graph.show_values": true,
+            "graph.metrics": [
+              "porcentaje"
+            ]
+          },
+          "metabase_version": "v0.50.26 (5a65f46)",
+          "parameters": [],
+          "created_at": "2026-12-02T03:46:03.070405Z",
+          "public_uuid": null
+        },
+        "updated_at": "2026-12-02T03:46:21.534252Z",
+        "col": 0,
+        "id": 34,
+        "parameter_mappings": [],
+        "card_id": 29,
+        "entity_id": "-7eSje1N21CuH5Cav-FYR",
+        "visualization_settings": {},
+        "size_y": 7,
+        "dashboard_id": 2,
+        "created_at": "2026-12-02T03:46:21.534252Z",
+        "row": 7
+      },
+      {
+        "size_x": 12,
+        "dashboard_tab_id": null,
+        "series": [],
+        "action_id": null,
+        "collection_authority_level": null,
+        "card": {
+          "cache_invalidated_at": null,
+          "description": null,
+          "archived": false,
+          "view_count": 2,
+          "collection_position": null,
+          "table_id": null,
+          "result_metadata": [
+            {
+              "display_name": "mes",
+              "field_ref": [
+                "field",
+                "mes",
+                {
+                  "base-type": "type/Date"
+                }
+              ],
+              "base_type": "type/Date",
+              "effective_type": "type/Date",
+              "name": "mes",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 23,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/DateTime": {
+                    "earliest": "2024-04-01T00:00:00Z",
+                    "latest": "2026-02-01T00:00:00Z"
+                  }
+                }
+              }
+            },
+            {
+              "display_name": "variacion_pct",
+              "field_ref": [
+                "field",
+                "variacion_pct",
+                {
+                  "base-type": "type/Decimal"
+                }
+              ],
+              "base_type": "type/Decimal",
+              "effective_type": "type/Decimal",
+              "name": "variacion_pct",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 22,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Number": {
+                    "min": -8.65,
+                    "q1": -2.3005561282938505,
+                    "q3": 8.16,
+                    "max": 12.26,
+                    "sd": 6.175955895672867,
+                    "avg": 2.7469565217391305
+                  }
+                }
+              }
+            }
+          ],
+          "initially_published_at": null,
+          "can_write": true,
+          "database_id": 2,
+          "enable_embedding": false,
+          "collection_id": null,
+          "query_type": "native",
+          "name": "Electrica: el monto es volátil, con su mayor alza en 2024-09 (+12.26 %)",
+          "last_used_at": "2026-12-02T03:49:37.643789Z",
+          "type": "question",
+          "query_average_duration": 57,
+          "creator_id": 1,
+          "moderation_reviews": [],
+          "updated_at": "2026-12-02T03:49:13.893007Z",
+          "made_public_by_id": null,
+          "embedding_params": null,
+          "cache_ttl": null,
+          "dataset_query": {
+            "type": "native",
+            "database": 2,
+            "native": {
+              "query": "-- R4: variación % mensual del monto de la carrera Electrica\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, variacion_pct FROM (\n  SELECT mes, round(100.0 * (monto - lag(monto) OVER (ORDER BY mes)) / lag(monto) OVER (ORDER BY mes), 2) AS variacion_pct\n  FROM (\n    SELECT mes, sum(monto) AS monto\n    FROM mv_cubo\n    WHERE carrera = 'Electrica'\n    GROUP BY mes\n  ) m\n) v\nWHERE variacion_pct IS NOT NULL\nORDER BY mes\n"
+            }
+          },
+          "id": 30,
+          "parameter_mappings": [],
+          "display": "bar",
+          "entity_id": "VvpXANV9nlOF9j9ORyaYH",
+          "collection_preview": true,
+          "visualization_settings": {
+            "graph.dimensions": [
+              "mes"
+            ],
+            "graph.x_axis.title_text": "Mes",
+            "graph.y_axis.title_text": "Variación mensual (%)",
+            "graph.x_axis.scale": "ordinal",
+            "graph.show_values": false,
+            "graph.metrics": [
+              "variacion_pct"
+            ]
+          },
+          "metabase_version": "v0.50.26 (5a65f46)",
+          "parameters": [],
+          "created_at": "2026-12-02T03:46:03.207097Z",
+          "public_uuid": null
+        },
+        "updated_at": "2026-12-02T03:46:21.534252Z",
+        "col": 12,
+        "id": 35,
+        "parameter_mappings": [],
+        "card_id": 30,
+        "entity_id": "bBWLlY96RqFAvVt1m3Tt3",
+        "visualization_settings": {},
+        "size_y": 7,
+        "dashboard_id": 2,
+        "created_at": "2026-12-02T03:46:21.534252Z",
+        "row": 7
+      },
+      {
+        "size_x": 24,
+        "dashboard_tab_id": null,
+        "series": [],
+        "action_id": null,
+        "collection_authority_level": null,
+        "card": {
+          "cache_invalidated_at": null,
+          "description": null,
+          "archived": false,
+          "view_count": 2,
+          "collection_position": null,
+          "table_id": null,
+          "result_metadata": [
+            {
+              "display_name": "mes",
+              "field_ref": [
+                "field",
+                "mes",
+                {
+                  "base-type": "type/Date"
+                }
+              ],
+              "base_type": "type/Date",
+              "effective_type": "type/Date",
+              "name": "mes",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 24,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/DateTime": {
+                    "earliest": "2024-03-01T00:00:00Z",
+                    "latest": "2026-02-01T00:00:00Z"
+                  }
+                }
+              }
+            },
+            {
+              "display_name": "acumulado",
+              "field_ref": [
+                "field",
+                "acumulado",
+                {
+                  "base-type": "type/Decimal"
+                }
+              ],
+              "base_type": "type/Decimal",
+              "effective_type": "type/Decimal",
+              "name": "acumulado",
+              "semantic_type": null,
+              "fingerprint": {
+                "global": {
+                  "distinct-count": 24,
+                  "nil%": 0.0
+                },
+                "type": {
+                  "type/Number": {
+                    "min": 108520.12,
+                    "q1": 787031.895,
+                    "q3": 2607929.02,
+                    "max": 3617172.13,
+                    "sd": 1078288.3042786103,
+                    "avg": 1718487.5083333335
+                  }
+                }
+              }
+            }
+          ],
+          "initially_published_at": null,
+          "can_write": true,
+          "database_id": 2,
+          "enable_embedding": false,
+          "collection_id": null,
+          "query_type": "native",
+          "name": "Sede Norte supera los 3.6 millones acumulados en 24 meses",
+          "last_used_at": "2026-12-02T03:49:37.643789Z",
+          "type": "question",
+          "query_average_duration": 64,
+          "creator_id": 1,
+          "moderation_reviews": [],
+          "updated_at": "2026-12-02T03:49:14.078795Z",
+          "made_public_by_id": null,
+          "embedding_params": null,
+          "cache_ttl": null,
+          "dataset_query": {
+            "type": "native",
+            "database": 2,
+            "native": {
+              "query": "-- R5: acumulado mes a mes de la sede Norte\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, sum(monto) OVER (ORDER BY mes) AS acumulado FROM (\n  SELECT mes, sum(monto) AS monto\n  FROM mv_cubo\n  WHERE sede = 'Norte'\n  GROUP BY mes\n) m\nORDER BY mes\n"
+            }
+          },
+          "id": 31,
+          "parameter_mappings": [],
+          "display": "area",
+          "entity_id": "MHF55ORfV5GnYd2G8MfOc",
+          "collection_preview": true,
+          "visualization_settings": {
+            "graph.dimensions": [
+              "mes"
+            ],
+            "graph.x_axis.title_text": "Mes",
+            "graph.y_axis.title_text": "Monto acumulado (USD)",
+            "graph.show_values": false,
+            "graph.metrics": [
+              "acumulado"
+            ]
+          },
+          "metabase_version": "v0.50.26 (5a65f46)",
+          "parameters": [],
+          "created_at": "2026-12-02T03:46:03.378696Z",
+          "public_uuid": null
+        },
+        "updated_at": "2026-12-02T03:46:21.534252Z",
+        "col": 0,
+        "id": 36,
+        "parameter_mappings": [],
+        "card_id": 31,
+        "entity_id": "1a1P4nRfcXV-CVq7YgO2k",
+        "visualization_settings": {},
+        "size_y": 7,
+        "dashboard_id": 2,
+        "created_at": "2026-12-02T03:46:21.534252Z",
+        "row": 14
+      }
+    ],
+    "param_values": null,
+    "initially_published_at": null,
+    "can_write": true,
+    "tabs": [],
+    "enable_embedding": false,
+    "collection_id": null,
+    "show_in_getting_started": false,
+    "name": "PC3 · Matrículas universitarias",
+    "width": "fixed",
+    "caveats": null,
+    "collection_authority_level": null,
+    "creator_id": 1,
+    "updated_at": "2026-12-02T03:46:21.534252Z",
+    "made_public_by_id": null,
+    "embedding_params": null,
+    "cache_ttl": null,
+    "last_used_param_values": {},
+    "id": 2,
+    "position": null,
+    "entity_id": "_K0gvEwtev95rP5dw5EmP",
+    "param_fields": null,
+    "last-edit-info": {
+      "id": 1,
+      "email": "admin@pc3.local",
+      "first_name": "Estudiante",
+      "last_name": "PC3",
+      "timestamp": "2026-12-02T03:46:21.620359Z"
+    },
+    "collection": {
+      "metabase.models.collection.root/is-root?": true,
+      "authority_level": null,
+      "name": "Nuestra Analítica",
+      "is_personal": false,
+      "id": "root",
+      "can_write": true
+    },
+    "parameters": [],
+    "auto_apply_filters": true,
+    "created_at": "2026-12-02T03:46:21.426527Z",
+    "public_uuid": null,
+    "points_of_interest": null
+  },
+  "cards": [
+    {
+      "cache_invalidated_at": null,
+      "description": null,
+      "archived": false,
+      "view_count": 2,
+      "collection_position": null,
+      "table_id": null,
+      "can_run_adhoc_query": true,
+      "result_metadata": [
+        {
+          "display_name": "mes",
+          "field_ref": [
+            "field",
+            "mes",
+            {
+              "base-type": "type/Date"
+            }
+          ],
+          "base_type": "type/Date",
+          "effective_type": "type/Date",
+          "name": "mes",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 24,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/DateTime": {
+                "earliest": "2024-03-01T00:00:00Z",
+                "latest": "2026-02-01T00:00:00Z"
+              }
+            }
+          }
+        },
+        {
+          "display_name": "monto",
+          "field_ref": [
+            "field",
+            "monto",
+            {
+              "base-type": "type/Decimal"
+            }
+          ],
+          "base_type": "type/Decimal",
+          "effective_type": "type/Decimal",
+          "name": "monto",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 24,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Number": {
+                "min": 108520.12,
+                "q1": 126984.765,
+                "q3": 172794.245,
+                "max": 190896.88,
+                "sd": 24568.92823593796,
+                "avg": 150715.50541666665
+              }
+            }
+          }
+        }
+      ],
+      "creator": {
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_login": "2026-12-02T03:51:55.566089Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "PC3",
+        "date_joined": "2026-12-02T03:44:48.462496Z",
+        "common_name": "Estudiante PC3"
+      },
+      "initially_published_at": null,
+      "can_write": true,
+      "database_id": 2,
+      "enable_embedding": false,
+      "collection_id": null,
+      "query_type": "native",
+      "name": "Sede Norte: el monto mensual crece de forma sostenida",
+      "last_query_start": "2026-12-02T03:49:37.598556Z",
+      "dashboard_count": 1,
+      "last_used_at": "2026-12-02T03:49:37.643789Z",
+      "type": "question",
+      "average_query_time": 79.8,
+      "creator_id": 1,
+      "moderation_reviews": [],
+      "updated_at": "2026-12-02T03:49:13.485914Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "dataset_query": {
+        "type": "native",
+        "database": 2,
+        "native": {
+          "query": "-- R1: monto por mes de la sede Norte\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, sum(monto) AS monto\nFROM mv_cubo\nWHERE sede = 'Norte'\nGROUP BY 1 ORDER BY 1\n"
+        }
+      },
+      "id": 27,
+      "parameter_mappings": [],
+      "display": "line",
+      "entity_id": "wU3HPDBRqWyOre9wqJWUP",
+      "collection_preview": true,
+      "last-edit-info": {
+        "id": 1,
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_name": "PC3",
+        "timestamp": "2026-12-02T03:46:02.544335Z"
+      },
+      "visualization_settings": {
+        "graph.dimensions": [
+          "mes"
+        ],
+        "graph.x_axis.title_text": "Mes",
+        "graph.y_axis.title_text": "Monto de matrícula (USD)",
+        "graph.show_values": false,
+        "graph.metrics": [
+          "monto"
+        ]
+      },
+      "collection": {
+        "metabase.models.collection.root/is-root?": true,
+        "authority_level": null,
+        "name": "Nuestra Analítica",
+        "is_personal": false,
+        "id": "root",
+        "can_write": true
+      },
+      "metabase_version": "v0.50.26 (5a65f46)",
+      "parameters": [],
+      "created_at": "2026-12-02T03:46:02.496562Z",
+      "parameter_usage_count": 0,
+      "public_uuid": null
+    },
+    {
+      "cache_invalidated_at": null,
+      "description": null,
+      "archived": false,
+      "view_count": 3,
+      "collection_position": null,
+      "table_id": null,
+      "can_run_adhoc_query": true,
+      "result_metadata": [
+        {
+          "display_name": "carrera",
+          "field_ref": [
+            "field",
+            "carrera",
+            {
+              "base-type": "type/Text"
+            }
+          ],
+          "base_type": "type/Text",
+          "effective_type": "type/Text",
+          "name": "carrera",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 3,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Text": {
+                "percent-json": 0.0,
+                "percent-url": 0.0,
+                "percent-email": 0.0,
+                "percent-state": 0.0,
+                "average-length": 8.333333333333334
+              }
+            }
+          }
+        },
+        {
+          "display_name": "monto",
+          "field_ref": [
+            "field",
+            "monto",
+            {
+              "base-type": "type/Decimal"
+            }
+          ],
+          "base_type": "type/Decimal",
+          "effective_type": "type/Decimal",
+          "name": "monto",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 3,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Number": {
+                "min": 1690093.5,
+                "q1": 1756780.355,
+                "q3": 2310206.93,
+                "max": 2427995.6,
+                "sd": 373639.8506019241,
+                "avg": 2024976.673333333
+              }
+            }
+          }
+        }
+      ],
+      "creator": {
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_login": "2026-12-02T03:51:55.566089Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "PC3",
+        "date_joined": "2026-12-02T03:44:48.462496Z",
+        "common_name": "Estudiante PC3"
+      },
+      "initially_published_at": null,
+      "can_write": true,
+      "database_id": 2,
+      "enable_embedding": false,
+      "collection_id": null,
+      "query_type": "native",
+      "name": "Diseño, Psicología y Eléctrica lideran el monto",
+      "last_query_start": "2026-12-02T03:49:37.599729Z",
+      "dashboard_count": 1,
+      "last_used_at": "2026-12-02T03:49:37.643789Z",
+      "type": "question",
+      "average_query_time": 59.666666666666664,
+      "creator_id": 1,
+      "moderation_reviews": [],
+      "updated_at": "2026-12-02T03:49:13.641668Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "dataset_query": {
+        "type": "native",
+        "database": 2,
+        "native": {
+          "query": "-- R2: top 3 carreras por monto\n-- vista materializada: el cubo ya viene calculado\nSELECT carrera, sum(monto) AS monto\nFROM mv_cubo\nGROUP BY carrera\nORDER BY monto DESC, carrera\nLIMIT 3\n"
+        }
+      },
+      "id": 28,
+      "parameter_mappings": [],
+      "display": "row",
+      "entity_id": "trAKcU_rrVrqMSIXAHH9b",
+      "collection_preview": true,
+      "last-edit-info": {
+        "id": 1,
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_name": "PC3",
+        "timestamp": "2026-12-02T03:49:13.649431Z"
+      },
+      "visualization_settings": {
+        "graph.dimensions": [
+          "carrera"
+        ],
+        "graph.x_axis.title_text": "Carrera",
+        "graph.y_axis.title_text": "Monto total (USD)",
+        "graph.show_values": true,
+        "graph.metrics": [
+          "monto"
+        ]
+      },
+      "collection": {
+        "metabase.models.collection.root/is-root?": true,
+        "authority_level": null,
+        "name": "Nuestra Analítica",
+        "is_personal": false,
+        "id": "root",
+        "can_write": true
+      },
+      "metabase_version": "v0.50.26 (5a65f46)",
+      "parameters": [],
+      "created_at": "2026-12-02T03:46:02.898624Z",
+      "parameter_usage_count": 0,
+      "public_uuid": null
+    },
+    {
+      "cache_invalidated_at": null,
+      "description": null,
+      "archived": false,
+      "view_count": 2,
+      "collection_position": null,
+      "table_id": null,
+      "can_run_adhoc_query": true,
+      "result_metadata": [
+        {
+          "display_name": "modalidad",
+          "field_ref": [
+            "field",
+            "modalidad",
+            {
+              "base-type": "type/Text"
+            }
+          ],
+          "base_type": "type/Text",
+          "effective_type": "type/Text",
+          "name": "modalidad",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 4,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Text": {
+                "percent-json": 0.0,
+                "percent-url": 0.0,
+                "percent-email": 0.0,
+                "percent-state": 0.0,
+                "average-length": 6.5
+              }
+            }
+          }
+        },
+        {
+          "display_name": "porcentaje",
+          "field_ref": [
+            "field",
+            "porcentaje",
+            {
+              "base-type": "type/Decimal"
+            }
+          ],
+          "base_type": "type/Decimal",
+          "effective_type": "type/Decimal",
+          "name": "porcentaje",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 4,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Number": {
+                "min": 9.64,
+                "q1": 11.72,
+                "q3": 38.285,
+                "max": 53.79,
+                "sd": 19.95964324163469,
+                "avg": 25.002499999999998
+              }
+            }
+          }
+        }
+      ],
+      "creator": {
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_login": "2026-12-02T03:51:55.566089Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "PC3",
+        "date_joined": "2026-12-02T03:44:48.462496Z",
+        "common_name": "Estudiante PC3"
+      },
+      "initially_published_at": null,
+      "can_write": true,
+      "database_id": 2,
+      "enable_embedding": false,
+      "collection_id": null,
+      "query_type": "native",
+      "name": "En Norte, más de la mitad del monto viene de la modalidad dual",
+      "last_query_start": "2026-12-02T03:49:37.604445Z",
+      "dashboard_count": 1,
+      "last_used_at": "2026-12-02T03:49:37.643789Z",
+      "type": "question",
+      "average_query_time": 58.0,
+      "creator_id": 1,
+      "moderation_reviews": [],
+      "updated_at": "2026-12-02T03:49:13.770343Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "dataset_query": {
+        "type": "native",
+        "database": 2,
+        "native": {
+          "query": "-- R3: % del monto de la sede Norte por modalidad\n-- vista materializada: el cubo ya viene calculado\nSELECT modalidad, round(100.0 * sum(monto) / sum(sum(monto)) OVER (), 2) AS porcentaje\nFROM mv_cubo\nWHERE sede = 'Norte'\nGROUP BY modalidad ORDER BY modalidad\n"
+        }
+      },
+      "id": 29,
+      "parameter_mappings": [],
+      "display": "bar",
+      "entity_id": "WxNvtsgkFwiy0m0GaM5IZ",
+      "collection_preview": true,
+      "last-edit-info": {
+        "id": 1,
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_name": "PC3",
+        "timestamp": "2026-12-02T03:46:03.079775Z"
+      },
+      "visualization_settings": {
+        "graph.dimensions": [
+          "modalidad"
+        ],
+        "graph.x_axis.title_text": "Modalidad",
+        "graph.y_axis.title_text": "Porcentaje del monto (%)",
+        "graph.show_values": true,
+        "graph.metrics": [
+          "porcentaje"
+        ]
+      },
+      "collection": {
+        "metabase.models.collection.root/is-root?": true,
+        "authority_level": null,
+        "name": "Nuestra Analítica",
+        "is_personal": false,
+        "id": "root",
+        "can_write": true
+      },
+      "metabase_version": "v0.50.26 (5a65f46)",
+      "parameters": [],
+      "created_at": "2026-12-02T03:46:03.070405Z",
+      "parameter_usage_count": 0,
+      "public_uuid": null
+    },
+    {
+      "cache_invalidated_at": null,
+      "description": null,
+      "archived": false,
+      "view_count": 2,
+      "collection_position": null,
+      "table_id": null,
+      "can_run_adhoc_query": true,
+      "result_metadata": [
+        {
+          "display_name": "mes",
+          "field_ref": [
+            "field",
+            "mes",
+            {
+              "base-type": "type/Date"
+            }
+          ],
+          "base_type": "type/Date",
+          "effective_type": "type/Date",
+          "name": "mes",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 23,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/DateTime": {
+                "earliest": "2024-04-01T00:00:00Z",
+                "latest": "2026-02-01T00:00:00Z"
+              }
+            }
+          }
+        },
+        {
+          "display_name": "variacion_pct",
+          "field_ref": [
+            "field",
+            "variacion_pct",
+            {
+              "base-type": "type/Decimal"
+            }
+          ],
+          "base_type": "type/Decimal",
+          "effective_type": "type/Decimal",
+          "name": "variacion_pct",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 22,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Number": {
+                "min": -8.65,
+                "q1": -2.3005561282938505,
+                "q3": 8.16,
+                "max": 12.26,
+                "sd": 6.175955895672867,
+                "avg": 2.7469565217391305
+              }
+            }
+          }
+        }
+      ],
+      "creator": {
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_login": "2026-12-02T03:51:55.566089Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "PC3",
+        "date_joined": "2026-12-02T03:44:48.462496Z",
+        "common_name": "Estudiante PC3"
+      },
+      "initially_published_at": null,
+      "can_write": true,
+      "database_id": 2,
+      "enable_embedding": false,
+      "collection_id": null,
+      "query_type": "native",
+      "name": "Electrica: el monto es volátil, con su mayor alza en 2024-09 (+12.26 %)",
+      "last_query_start": "2026-12-02T03:49:37.598558Z",
+      "dashboard_count": 1,
+      "last_used_at": "2026-12-02T03:49:37.643789Z",
+      "type": "question",
+      "average_query_time": 65.6,
+      "creator_id": 1,
+      "moderation_reviews": [],
+      "updated_at": "2026-12-02T03:49:13.893007Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "dataset_query": {
+        "type": "native",
+        "database": 2,
+        "native": {
+          "query": "-- R4: variación % mensual del monto de la carrera Electrica\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, variacion_pct FROM (\n  SELECT mes, round(100.0 * (monto - lag(monto) OVER (ORDER BY mes)) / lag(monto) OVER (ORDER BY mes), 2) AS variacion_pct\n  FROM (\n    SELECT mes, sum(monto) AS monto\n    FROM mv_cubo\n    WHERE carrera = 'Electrica'\n    GROUP BY mes\n  ) m\n) v\nWHERE variacion_pct IS NOT NULL\nORDER BY mes\n"
+        }
+      },
+      "id": 30,
+      "parameter_mappings": [],
+      "display": "bar",
+      "entity_id": "VvpXANV9nlOF9j9ORyaYH",
+      "collection_preview": true,
+      "last-edit-info": {
+        "id": 1,
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_name": "PC3",
+        "timestamp": "2026-12-02T03:46:03.21633Z"
+      },
+      "visualization_settings": {
+        "graph.dimensions": [
+          "mes"
+        ],
+        "graph.x_axis.title_text": "Mes",
+        "graph.y_axis.title_text": "Variación mensual (%)",
+        "graph.x_axis.scale": "ordinal",
+        "graph.show_values": false,
+        "graph.metrics": [
+          "variacion_pct"
+        ]
+      },
+      "collection": {
+        "metabase.models.collection.root/is-root?": true,
+        "authority_level": null,
+        "name": "Nuestra Analítica",
+        "is_personal": false,
+        "id": "root",
+        "can_write": true
+      },
+      "metabase_version": "v0.50.26 (5a65f46)",
+      "parameters": [],
+      "created_at": "2026-12-02T03:46:03.207097Z",
+      "parameter_usage_count": 0,
+      "public_uuid": null
+    },
+    {
+      "cache_invalidated_at": null,
+      "description": null,
+      "archived": false,
+      "view_count": 2,
+      "collection_position": null,
+      "table_id": null,
+      "can_run_adhoc_query": true,
+      "result_metadata": [
+        {
+          "display_name": "mes",
+          "field_ref": [
+            "field",
+            "mes",
+            {
+              "base-type": "type/Date"
+            }
+          ],
+          "base_type": "type/Date",
+          "effective_type": "type/Date",
+          "name": "mes",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 24,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/DateTime": {
+                "earliest": "2024-03-01T00:00:00Z",
+                "latest": "2026-02-01T00:00:00Z"
+              }
+            }
+          }
+        },
+        {
+          "display_name": "acumulado",
+          "field_ref": [
+            "field",
+            "acumulado",
+            {
+              "base-type": "type/Decimal"
+            }
+          ],
+          "base_type": "type/Decimal",
+          "effective_type": "type/Decimal",
+          "name": "acumulado",
+          "semantic_type": null,
+          "fingerprint": {
+            "global": {
+              "distinct-count": 24,
+              "nil%": 0.0
+            },
+            "type": {
+              "type/Number": {
+                "min": 108520.12,
+                "q1": 787031.895,
+                "q3": 2607929.02,
+                "max": 3617172.13,
+                "sd": 1078288.3042786103,
+                "avg": 1718487.5083333335
+              }
+            }
+          }
+        }
+      ],
+      "creator": {
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_login": "2026-12-02T03:51:55.566089Z",
+        "is_qbnewb": false,
+        "is_superuser": true,
+        "id": 1,
+        "last_name": "PC3",
+        "date_joined": "2026-12-02T03:44:48.462496Z",
+        "common_name": "Estudiante PC3"
+      },
+      "initially_published_at": null,
+      "can_write": true,
+      "database_id": 2,
+      "enable_embedding": false,
+      "collection_id": null,
+      "query_type": "native",
+      "name": "Sede Norte supera los 3.6 millones acumulados en 24 meses",
+      "last_query_start": "2026-12-02T03:49:37.599729Z",
+      "dashboard_count": 1,
+      "last_used_at": "2026-12-02T03:49:37.643789Z",
+      "type": "question",
+      "average_query_time": 73.6,
+      "creator_id": 1,
+      "moderation_reviews": [],
+      "updated_at": "2026-12-02T03:49:14.078795Z",
+      "made_public_by_id": null,
+      "embedding_params": null,
+      "cache_ttl": null,
+      "dataset_query": {
+        "type": "native",
+        "database": 2,
+        "native": {
+          "query": "-- R5: acumulado mes a mes de la sede Norte\n-- vista materializada: el cubo ya viene calculado\nSELECT mes, sum(monto) OVER (ORDER BY mes) AS acumulado FROM (\n  SELECT mes, sum(monto) AS monto\n  FROM mv_cubo\n  WHERE sede = 'Norte'\n  GROUP BY mes\n) m\nORDER BY mes\n"
+        }
+      },
+      "id": 31,
+      "parameter_mappings": [],
+      "display": "area",
+      "entity_id": "MHF55ORfV5GnYd2G8MfOc",
+      "collection_preview": true,
+      "last-edit-info": {
+        "id": 1,
+        "email": "admin@pc3.local",
+        "first_name": "Estudiante",
+        "last_name": "PC3",
+        "timestamp": "2026-12-02T03:46:03.386627Z"
+      },
+      "visualization_settings": {
+        "graph.dimensions": [
+          "mes"
+        ],
+        "graph.x_axis.title_text": "Mes",
+        "graph.y_axis.title_text": "Monto acumulado (USD)",
+        "graph.show_values": false,
+        "graph.metrics": [
+          "acumulado"
+        ]
+      },
+      "collection": {
+        "metabase.models.collection.root/is-root?": true,
+        "authority_level": null,
+        "name": "Nuestra Analítica",
+        "is_personal": false,
+        "id": "root",
+        "can_write": true
+      },
+      "metabase_version": "v0.50.26 (5a65f46)",
+      "parameters": [],
+      "created_at": "2026-12-02T03:46:03.378696Z",
+      "parameter_usage_count": 0,
+      "public_uuid": null
+    }
+  ]
+}
